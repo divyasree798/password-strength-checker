@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Password Strength Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Password Strength Checker</h1>
+
+        <p class="description">
+            Evaluate a sample password and learn how to improve it.
+        </p>
+
+        <label for="password">Enter sample password:</label>
+
+        <input type="password" id="password"
+               placeholder="Enter a sample password"
+               autocomplete="off">
+
+        <div class="strength-meter">
+            <div id="strength-bar"></div>
+        </div>
+
+        <p id="result" aria-live="polite">Waiting for input...</p>
+
+        <p id="score">Score: 0/6</p>
+
+        <p id="length">Length: 0</p>
+
+        <p id="feedback"></p>
+
+        <p class="privacy-note">
+            Educational tool. Use sample passwords only.
+            Passwords are not stored or transmitted by this application.
+            A high score does not guarantee security.
+        </p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
